@@ -1,0 +1,76 @@
+.app-container {
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+
+.header {
+  background: linear-gradient(90deg, #1e3c72, #2a5298);
+  color: white;
+  padding: 15px;
+  border-radius: 8px;
+  margin: 10px;
+}
+
+.map-container {
+  height: calc(100vh - 160px);
+  margin: 10px;
+  border-radius: 10px;
+}
+
+/* search */
+.search-box {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin: 10px;
+}
+
+.search-box input {
+  padding: 8px;
+  width: 200px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.search-box button {
+  padding: 8px 15px;
+  background: #2a5298;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.search-box button:hover {
+  background: #1e3c72;
+}
+
+/* 🔥 ROUTE PANEL FIX */
+.leaflet-routing-container {
+  max-height: 300px;       /* control size */
+  overflow-y: auto;        /* enable scroll */
+  width: 320px;
+
+  position: absolute;
+  top: 90px;
+  right: 20px;
+  z-index: 1000;
+
+  background: white;
+  border-radius: 10px;
+  padding: 10px;
+
+  box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+  font-size: 14px;
+}
+
+/* smaller text inside */
+.leaflet-routing-container table {
+  font-size: 13px;
+}
+
+/* header styling */
+.leaflet-routing-container h2 {
+  font-size: 15px;
+  margin-bottom: 5px;
+}
